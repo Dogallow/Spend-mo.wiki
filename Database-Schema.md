@@ -1,2 +1,5 @@
-![Screenshot 2022-11-22 103627](https://user-images.githubusercontent.com/95613961/203480652-f8b77bfa-a2b3-40b2-b147-9d468028bff2.jpg)
-![Screenshot 2022-11-22 103501](https://user-images.githubusercontent.com/95613961/203480653-aa82fe53-da1e-417f-a25b-786e56429327.jpg)
+
+![Database Schema Image 2022-12-29 185934](https://user-images.githubusercontent.com/95613961/210029771-c4d4734b-a872-4c94-bfff-07cbde2df272.jpg)
+
+
+![Database Schema Image2 2022-12-29 185442](https://user-images.githubusercontent.com/95613961/210029823-c7684208-594b-4671-8517-9c932d1b93b9.jpg)
